@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.venv/
+
+# VTech annual reports. Company copyright, ~38MB, freely downloadable.
+# See sources/README.md.
+sources/*.pdf
